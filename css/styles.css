@@ -1,0 +1,204 @@
+/* vennclass/css/styles.css */
+
+:root {
+  --bg: #0b0f17;
+  --panel: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --stroke: #e5e7eb;
+  --u-bg: #0f172a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header, footer {
+  padding: 16px;
+  background: var(--panel);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: none;
+}
+
+main {
+  padding: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---- VennClass UI helpers ---- */
+
+.vc-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.vc-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.vc-header, .vc-footer {
+  padding: 16px;
+}
+
+.vc-main {
+  padding: 16px;
+}
+
+.vc-title {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.vc-subtitle {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.vc-venn {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* ---- Toolbar / Buttons ---- */
+
+.vc-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.vc-toolbarButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vc-btn {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.vc-btn:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.vc-btnActive {
+  border-color: rgba(96, 165, 250, 0.65);
+  background: rgba(96, 165, 250, 0.18);
+}
+
+/* ---- Formula input ---- */
+
+.vc-formulaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.vc-input {
+  flex: 1 1 420px;
+  min-width: 240px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  padding: 9px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  outline: none;
+}
+
+.vc-input:focus {
+  border-color: rgba(96, 165, 250, 0.65);
+}
+
+/* ---- Modal (symbol keyboard) ---- */
+
+.vc-modalOverlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 50;
+}
+
+.vc-modalOverlay.vc-modalOpen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vc-modal {
+  width: min(720px, 96vw);
+  max-height: min(720px, 90vh);
+  overflow: auto;
+  border-radius: 14px;
+  background: rgba(17, 24, 39, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 14px;
+}
+
+.vc-modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.vc-kbGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.vc-kbKey {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+}
+
+.vc-kbKey:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.vc-modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
